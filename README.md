@@ -22,8 +22,8 @@
 
 <div align="left">
   
-[![My Skills](https://skillicons.dev/icons?i=ruby,js,py,rust,swift,bash,solidity,rails,ts,astro,react,nodejs)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=postgres,sqlite,mysql,fastapi,django,jest,tailwind,git,supabase,docker,raspberrypi,aws)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ruby,js,rust,python,swift,bash,solidity,rails,ts,astro,react,nodejs)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=postgres,sqlite,mysql,fastapi,django,tailwind,git,debian,supabase,docker,raspberrypi,aws)](https://skillicons.dev)
 
 </div>
 
